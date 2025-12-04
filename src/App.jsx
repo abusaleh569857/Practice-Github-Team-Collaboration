@@ -8,7 +8,9 @@ function App() {
 
   return (
     <>
-      <h1 className="bg-cyan-300 text-center ">Welcome to the React Project</h1>
+      <h1 className="bg-cyan-300 text-center text-2xl">
+        Welcome to the React Project
+      </h1>
     </>
   );
 }
