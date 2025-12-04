@@ -3,6 +3,7 @@ import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
 import LoginPage from "./pages/Login/LoginPage";
+import Register from "./pages/Register/Register";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -13,6 +14,7 @@ function App() {
         Welcome to the React Project
       </h1>
       <LoginPage></LoginPage>
+      <Register></Register>
     </>
   );
 }
