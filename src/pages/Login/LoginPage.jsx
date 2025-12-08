@@ -12,7 +12,7 @@ const LoginPage = () => {
           className="p-2 border-2 border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg"
           type="text"
           name="username"
-          id="username"
+          id="login-username"
           placeholder="Enter Your Username"
         />
         <label className="text-sm font-medium" htmlFor="">
@@ -22,7 +22,7 @@ const LoginPage = () => {
           className="p-2 border-2 border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg"
           type="password"
           name="password"
-          id="password"
+          id="login-password"
           placeholder="Enter Your Password"
         />
         <button

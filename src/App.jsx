@@ -4,10 +4,9 @@ import viteLogo from "/vite.svg";
 import "./App.css";
 import LoginPage from "./pages/Login/LoginPage";
 import Register from "./pages/Register/Register";
+import Counter from "./pages/component/counter";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <h1 className="bg-cyan-300 text-center text-2xl">
@@ -15,6 +14,7 @@ function App() {
       </h1>
       <LoginPage></LoginPage>
       <Register></Register>
+      <Counter></Counter>
     </>
   );
 }
